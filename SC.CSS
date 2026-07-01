@@ -1,0 +1,17 @@
+body {
+    background-image: url(https://cdn-icons-png.flaticon.com/512/9929/9929246.png);
+    background-size: cover;
+    color: white;  
+    font-family: Arial, sans-serif;
+    flex-direction: column;
+    align-items: center;
+}  
+
+section {
+    background-color: #8e2d2d;
+    background-color: rgb(80, 32, 32);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(246, 80, 80, 0.5);
+
+}

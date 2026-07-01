@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INGRESO DE PRODUCTOS</title>
+    <link rel="stylesheet" href="SC.CSS">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <main>
+        <section style="max-width: 500px; margin: 0 auto; padding: 20px; font-family: sans-serif;">
+            <h1 style="text-align: center;">INGRESO DE PRODUCTOS</h1>
+            
+            <form id="productForm" onsubmit="agregarProducto(event)">
+                <div style="margin-bottom: 15px;">
+                    <label for="productname">Nombre del Producto:</label><br>
+                    <input type="text" id="productname" required style="width: 100%;">
+                </div>
+                
+                <div style="margin-bottom: 15px;">
+                    <label for="quantity">Cantidad:</label><br>
+                    <input type="number" id="quantity" required style="width: 100%;">
+                </div>
+                
+                <div style="margin-bottom: 15px;">
+                    <label for="price">Precio:</label><br>
+                    <input type="number" id="price" required step="0.01" style="width: 100%;">
+                </div>
+                
+                <div style="text-align: center; margin-bottom: 20px;">
+                    <button type="submit">Agregar Producto</button>
+                </div>
+            </form>
+
+            <div id="contenedor-informe" style="margin-top: 20px; border-top: 2px solid #ccc; padding-top: 15px;">
+                <h3 style="text-align: center;">Productos Registrados</h3>
+                <ul id="listaProductos" style="list-style-type: none; padding: 0;">
+                    </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <button type="button" onclick="exportarInformePDF()" style="background-color: #4CAF50; color: white; padding: 10px 20px; border: none; cursor: pointer;">Exportar a PDF</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="SC.JS"></script>
+</body>
+</html>
